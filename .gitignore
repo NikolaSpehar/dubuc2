@@ -1,1 +1,47 @@
+# Podaci i izlazi (dijele se preko Google Drivea, ne preko Gita)
+data/
+outputs/
 
+# Modeli i checkpointovi
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Audio i spremljeni spektrogrami
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualna okruženja
+venv/
+.venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Praćenje eksperimenata
+wandb/
+runs/
+lightning_logs/
+
+# Tajne i lokalne postavke
+.env
+*.key
+
+# Uređivači i operacijski sustavi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
